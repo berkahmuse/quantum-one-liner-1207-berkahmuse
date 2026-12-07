@@ -3,7 +3,11 @@
 
 import os
 
-LINE = "Schrödinger's cat sent me a text: 'Alive, dead, or just ignoring you? Open the box and find out.'"
+LINE = (
+    "Schrödinger's cat finally texted back: 'Alive, dead, and leaving you "
+    "on read until somebody opens this box.'"
+)
+assert 1 <= len(LINE) <= 280 and LINE.strip()
 
 
 def emit() -> int:
